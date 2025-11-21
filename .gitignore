@@ -1,0 +1,80 @@
+# -------------------------
+# Node.js
+# -------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+log/
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage
+coverage/
+.nyc_output/
+
+# Build outputs
+dist/
+build/
+out/
+
+# Next.js
+.next/
+.vercel/
+*.next
+
+# React (Vite)
+dist/
+vite.config.ts.timestamp*
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Sequelize
+sequelize-data/
+*.sqlite
+*.sqlite3
+
+# VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/tasks.json
+
+# JetBrains IDEs
+.idea/
+*.iml
+
+# Docker
+docker-data/
+docker-compose.override.yml
+
+# Uploads (nếu có)
+uploads/
+public/uploads/
+storage/
+
+# Cache
+.cache/
+.eslintcache
+parcel-cache/
+turbo/
